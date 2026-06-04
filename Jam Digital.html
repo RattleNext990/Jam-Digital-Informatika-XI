@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+  <head>
+
+    <meta charset UTF="8" /> <!-- ini buat parameter pembaca di browser yang menandakan dia bisa memuat berbagai jenis karakter sehingga web tidak bigung saat menampilkannya -->
+    <tittle class="tittle">WEBSITE JAM DIGITAL</tittle>
+    <link rel="stylesheet" href="Jam Digital.css" />
+  </head>
+  <body>
+     <h1> PROJECT #2</h1>
+     <div class="typing-container"> <!--Ini untuk efek mengetik dibentuk suatu div class agar dapat men-wrap (sedikit vibe code)-->
+
+     <h3>
+      <span class="typed-text" Selamat Datang di page Jam Digital, Disini anda akan menemukan jam yang diproyeksikan dalam bentuk webpage dengan kolaborasi [html] [css] dan [js]. Adapun disini saya akan menggunakan 3 jenis tanggalan yakni Masehi, Hijriah Dan Alamanak Jawa. Enjoy It :) ></span>
+      <span class="cursor">&nbsp;</span>
+    </h3>
+     </div>
+    <div class="Card Clock"> <!-- disini adalah div untuk kotak elemen jamnya-->
+      <div id="Tanggal,Bulan,Tahun"></div>
+      <div id="Jam Digital"></div>
+    </div>
+     <div class="container"> <!-- sama dengan atasnya kotak container pembatas-->
+    <div>
+
+    </div>
+
+    <div class="clock-panel"> 
+      <div class="corner tl"></div>
+      <div class="corner tr"></div>
+     
+      <div class="corner br"></div>
+      <div class="pulse"></div>
+
+      <div class="time-display"> <!-- ini adalah panel display jamnya berupa 2 digit per satuan waktu-->
+        <div class="digit-group">
+          <span class="digit" id="h1">0</span>
+          <span class="digit" id="h2">0</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="digit-group">
+          <span class="digit" id="m1">0</span>
+          <span class="digit" id="m2">0</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="digit-group">
+          <span class="digit" id="s1">0</span>
+          <span class="digit" id="s2">0</span>
+        </div>
+      </div>
+
+      <div class="label-row"> <!--Disini Keterangan Jam, Menit dan Detik-->
+        <div class="label">JAM</div>
+        <div class="label">MENIT</div>
+        <div class="label">DETIK</div>
+      </div>
+
+      <div class="seconds-bar-wrap"> <!-- Disini adalah proggres bar sebagai tampilan menarik-->
+        <div class="seconds-label">
+          <span>00</span><span id="sec-num">00</span><span>60</span>
+        </div>
+
+        <div class="seconds-track"> <!--disini barulah 3 tanggalan diterapkan menggunakan kolaborasi jscript-->
+          <div class="seconds-fill" id="sec-bar" style="width:0%"></div>
+        </div>
+      </div>
+
+      <div class="ms-display">.<span id="ms">000</span></div>
+      <div class="date-display" id="date">—</div>
+       <div class="hijriah-date-display" id="hijriah"></div>
+       <div class="Weton-date-display" id="Weton"></div>
+    </div>
+   <div> <h5>🔒 © 2026 Kautsar Ghany Akbar (17 / XI C). All Rights Reserved.
+Dijaga ketat oleh algoritma; dilarang keras copas tanpa izin, nanti error-nya pindah ke kamu! 😉</h5></div>
+    <script src="Script  Jam Digital.js"></script>
+  </body>
+</html>
+>
